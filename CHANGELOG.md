@@ -6,12 +6,23 @@
 
 ## Unreleased (2026-12-10)
 
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`d4e7428`](https://github.com/stdlib-js/stdlib/commit/d4e7428577fe1c879af15d49f01b87c8b7a111ea) - correct private member name `_sek` to `_sep` [(#12570)](https://github.com/stdlib-js/stdlib/pull/12570)
+
+</section>
+
+<!-- /.bug-fixes -->
+
 <section class="commits">
 
 ### Commits
 
 <details>
 
+-   [`d4e7428`](https://github.com/stdlib-js/stdlib/commit/d4e7428577fe1c879af15d49f01b87c8b7a111ea) - **fix:** correct private member name `_sek` to `_sep` [(#12570)](https://github.com/stdlib-js/stdlib/pull/12570) _(by Philipp Burckhardt, Athan Reines)_
 -   [`3c34c09`](https://github.com/stdlib-js/stdlib/commit/3c34c096a27157637359fddd1069a3ab60b01342) - **refactor:** align stream constructor parameter names with documentation [(#12624)](https://github.com/stdlib-js/stdlib/pull/12624) _(by Philipp Burckhardt, Athan Reines)_
 -   [`75a9f4d`](https://github.com/stdlib-js/stdlib/commit/75a9f4dfad0a296d9d57a475e683cf023d977151) - **bench:** refactor to use string interpolation in `@stdlib/random-streams` [(#11422)](https://github.com/stdlib-js/stdlib/pull/11422) _(by Karan Anand)_
 
